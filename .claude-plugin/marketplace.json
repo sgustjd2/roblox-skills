@@ -1,0 +1,14 @@
+{
+  "name": "roblox-skills",
+  "description": "로블록스 게임 제작용 Claude Code 스킬 40개 (한국어)",
+  "owner": {
+    "name": "sgustjd2"
+  },
+  "plugins": [
+    {
+      "name": "roblox-skills",
+      "source": "./",
+      "description": "로블록스 게임 제작용 Claude Code 스킬 40개 (한국어)"
+    }
+  ]
+}

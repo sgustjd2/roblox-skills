@@ -1,0 +1,9 @@
+{
+  "name": "roblox-skills",
+  "version": "1.0.0",
+  "description": "로블록스 게임 제작용 Claude Code 스킬 40개 (한국어)",
+  "author": {
+    "name": "sgustjd2"
+  },
+  "repository": "https://github.com/sgustjd2/roblox-skills"
+}
